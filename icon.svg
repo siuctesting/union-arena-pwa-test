@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="96" fill="#0b0f22"/>
+<g transform="rotate(-14 170 300)"><rect x="80" y="150" width="180" height="260" rx="22" fill="#f3dfae"/><path d="M170 330c-38-30-58-52-58-78 0-20 15-34 33-34 11 0 20 6 25 14 5-8 14-14 25-14 18 0 33 14 33 34 0 26-20 48-58 78z" fill="#d64545"/></g>
+<g transform="rotate(14 342 300)"><rect x="252" y="150" width="180" height="260" rx="22" fill="#f3dfae"/><circle cx="342" cy="245" r="30" fill="#333a4d"/><circle cx="312" cy="285" r="30" fill="#333a4d"/><circle cx="372" cy="285" r="30" fill="#333a4d"/><path d="M342 290l14 52h-28z" fill="#333a4d"/></g>
+<rect x="166" y="120" width="180" height="260" rx="22" fill="#f7e8c0"/>
+<path d="M256 200c34 40 52 66 52 92 0 24-20 40-42 34 6 14 12 24 20 34h-60c8-10 14-20 20-34-22 6-42-10-42-34 0-26 18-52 52-92z" fill="#333a4d"/>
+<text x="256" y="468" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="#f7e8c0" text-anchor="middle">UA</text>
+</svg>
