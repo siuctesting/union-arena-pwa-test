@@ -1,11 +1,16 @@
-# UNION ARENA PWA 試版 — GitHub Pages 部署包（gh-v7）
+# UNION ARENA PWA 試版 — GitHub Pages 部署包（gh-v8）
 
 已同步 MVP 最新狀態：十七副 yc-card 測試牌組（黃EMT、陳兔、雷姆&486 藍色、水門篇 綠色、
 陽劍、貝蒂、大哥、神化、Goddamn、EVA 真嗣&綾波零、deku、轉生史萊姆 利姆路＆蒼影、
 Mayuri、苦樓撒起億級狗（BLEACH）、曉美焰、銀魂 御庭番＆沖田、銀魂 新選組）
 同最新對戰介面。緋焰騎士團／蒼潮術士團已移除。
 
-今版（gh-v7）新增同步：
+今版（gh-v8）新增同步：
+- Bot 學 yc-card AI 值得學嘅打法（唔學唔移動／全攻唔留守）：先能源後前線出牌次序、
+  突襲即攻（突襲登場解場亦計價值）、解場打威脅最大、AP抽留畀有剩AP／卡手時先抽後決策、
+  斬殺回合先清防禦者、攻擊大至小逼防禦、阻擋分工（細隻擋大攻、BP贏擋細攻）、
+  移動克制唔拆能源線。Lv.2+ 已套用，Lv.3／Lv.4 保留防守缺口同斬殺規劃。
+- 卡圖檔 cards-1.js 至 cards-5.js 同 gh-v7 完全相同，今版只改 index.html／sw.js／README。
 - 五副新牌組：Mayuri（命運石之門）、苦樓撒起億級狗（BLEACH 千年血戰篇）、曉美焰
   （魔法少女小圓）、銀魂 御庭番＆沖田、銀魂 新選組；卡圖增至 240 張。
 - Lv.4 專家 Bot 同 MVP 最新 UI／判定一併同步（突襲分步選擇、「看場面」／「返回」、
@@ -19,7 +24,7 @@ Mayuri、苦樓撒起億級狗（BLEACH）、曉美焰、銀魂 御庭番＆沖�
 360px JPEG base64 內嵌，每檔約 2.9–3.1MB，成包約 14.9MiB）、`sw.js`、
 `manifest.webmanifest`、`icon.svg`、`.nojekyll`。
 所有路徑都係相對路徑（`./`），喺 GitHub Pages 專案子路徑
-`/union-arena-pwa-test/` 之下都行到。Service Worker 快取版本 `ua-pwa-gh-v7`，
+`/union-arena-pwa-test/` 之下都行到。Service Worker 快取版本 `ua-pwa-gh-v8`，
 已安裝舊版嘅裝置連線開一次就會更新（新 SW 會自動接管，下次開啟即新版）。
 
 卡圖只作私人測試，請勿公開分享。
