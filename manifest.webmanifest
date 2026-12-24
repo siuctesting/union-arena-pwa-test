@@ -2,7 +2,7 @@
   "name": "UNION ARENA PWA 試版",
   "short_name": "UA 對戰",
   "lang": "zh-Hant",
-  "description": "私人 UNION ARENA 風格卡牌對戰 PWA 試版：十二副測試牌組打 Bot，離線可玩。",
+  "description": "私人 UNION ARENA 風格卡牌對戰 PWA 試版：十七副測試牌組打 Bot，離線可玩。",
   "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
