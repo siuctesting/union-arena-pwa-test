@@ -1,5 +1,5 @@
-// UNION ARENA PWA 試版 service worker — GitHub Pages 版（子路徑相對路徑，gh-v9）。
-const VERSION = "gh-v9";
+// UNION ARENA PWA 試版 service worker — GitHub Pages 版（子路徑相對路徑，gh-v10）。
+const VERSION = "gh-v10";
 const CACHE = "ua-pwa-" + VERSION;
 const PRECACHE = ["./", "./index.html", "./cards-1.js", "./cards-2.js", "./cards-3.js", "./cards-4.js", "./cards-5.js", "./manifest.webmanifest", "./icon.svg", "./sw.js"];
 
