@@ -1,7 +1,7 @@
-// UNION ARENA PWA 試版 service worker — GitHub Pages 版（子路徑相對路徑，gh-v10）。
-const VERSION = "gh-v10";
+// UNION ARENA PWA 試版 service worker — GitHub Pages 版（子路徑相對路徑，gh-v11）。
+const VERSION = "gh-v11";
 const CACHE = "ua-pwa-" + VERSION;
-const PRECACHE = ["./", "./index.html", "./cards-1.js", "./cards-2.js", "./cards-3.js", "./cards-4.js", "./cards-5.js", "./manifest.webmanifest", "./icon.svg", "./sw.js"];
+const PRECACHE = ["./", "./index.html", "./cards-1.js", "./cards-2.js", "./cards-3.js", "./cards-4.js", "./cards-5.js", "./cards-6.js", "./manifest.webmanifest", "./icon.svg", "./sw.js"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) =>
