@@ -1,11 +1,16 @@
-# UNION ARENA PWA 試版 — GitHub Pages 部署包（gh-v12）
+# UNION ARENA PWA 試版 — GitHub Pages 部署包（gh-v13）
 
-已同步 MVP v12：十九副 yc-card 測試牌組（黃EMT、陳兔、雷姆&486 藍色、水門篇 綠色、
+已同步 MVP v13：十九副 yc-card 測試牌組（黃EMT、陳兔、雷姆&486 藍色、水門篇 綠色、
 陽劍、貝蒂、大哥、神化、Goddamn、EVA 真嗣&綾波零、deku、轉生史萊姆 利姆路＆蒼影、
 Mayuri、苦樓撒起億級狗（BLEACH）、曉美焰、銀魂 御庭番＆沖田、銀魂 新選組、
 黃小栗帽、黃小圓）同最新對戰介面。
 
-今版（gh-v12）新增同步：
+今版（gh-v13）新增同步：
+- 碧翠絲突襲激活修復：菜月昴攻擊時公開牌庫頂突襲碧翠絲，登場效果
+  「菜月昴選最多1張並激活」喺防禦／傷害／觸發之前即時處理，候選只列
+  休息中嘅菜月昴，活動後可以再攻擊；因效果登場抽1張一併修好。
+  卡圖不變（1083 張），cards-1.js 至 cards-24.js 無需重新上載。
+- 以下為 gh-v12 已同步內容：
 - 卡牌資料庫 835 張：Re:Zero 222、福音戰士新劇場版 137、To LOVE 出包王女 112、
   賽馬娘 Pretty Derby 138、天元突破紅蓮螺巖 97 全系列，連其他牌組卡；
   按作品／顏色／類型等篩選搜尋，異圖喺詳情切換，未入牌組嘅卡有標示。
@@ -25,7 +30,7 @@ Mayuri、苦樓撒起億級狗（BLEACH）、曉美焰、銀魂 御庭番＆沖�
 （1083 張卡圖 360px JPEG base64 內嵌，每檔約 2.7–2.9MB）、`sw.js`、
 `manifest.webmanifest`、`icon.svg`、`.nojekyll`。總大小約 67MB。
 所有路徑都係相對路徑（`./`），喺 GitHub Pages 專案子路徑
-`/union-arena-pwa-test/` 之下都行到。Service Worker 快取版本 `ua-pwa-gh-v12`，
+`/union-arena-pwa-test/` 之下都行到。Service Worker 快取版本 `ua-pwa-gh-v13`，
 已安裝舊版嘅裝置連線開一次就會更新（新 SW 會自動接管，下次開啟即新版）。
 
 卡圖只作私人測試，請勿公開分享。
