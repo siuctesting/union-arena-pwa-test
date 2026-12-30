@@ -2,7 +2,7 @@
   "name": "UNION ARENA PWA 試版",
   "short_name": "UA 對戰",
   "lang": "zh-Hant",
-  "description": "私人 UNION ARENA 風格卡牌對戰 PWA 試版：十九副測試牌組打 Bot、835 張卡牌資料庫、卡組編輯／自訂卡組、對戰紀錄／回放，離線可玩。",
+  "description": "私人 UNION ARENA 風格卡牌對戰 PWA 試版：十九副測試牌組打 Bot、1159 張卡牌資料庫（連 BLEACH 死神 千年血戰篇全系列，紫色全 104 卡號可對戰）、卡組編輯／自訂卡組（異圖選擇／代表圖）、上一步、對戰紀錄／回放，離線可玩。",
   "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
