@@ -1,7 +1,7 @@
-// UNION ARENA PWA 試版 service worker — GitHub Pages 版（子路徑相對路徑，gh-v15）。
-const VERSION = "gh-v15";
+// UNION ARENA PWA 試版 service worker — GitHub Pages 版（子路徑相對路徑，gh-v16）。
+const VERSION = "gh-v16";
 const CACHE = "ua-pwa-" + VERSION;
-const PRECACHE = ["./", "./index.html", "./cards-1.js", "./cards-2.js", "./cards-3.js", "./cards-4.js", "./cards-5.js", "./cards-6.js", "./cards-7.js", "./cards-8.js", "./cards-9.js", "./cards-10.js", "./cards-11.js", "./cards-12.js", "./cards-13.js", "./cards-14.js", "./cards-15.js", "./cards-16.js", "./cards-17.js", "./cards-18.js", "./cards-19.js", "./cards-20.js", "./cards-21.js", "./cards-22.js", "./cards-23.js", "./cards-24.js", "./cards-25.js", "./cards-26.js", "./cards-27.js", "./cards-28.js", "./cards-29.js", "./cards-30.js", "./cards-31.js", "./cards-32.js", "./cards-33.js", "./cards-34.js", "./manifest.webmanifest", "./icon.svg", "./sw.js"];
+const PRECACHE = ["./", "./index.html", "./cards-1.js", "./cards-2.js", "./cards-3.js", "./cards-4.js", "./cards-5.js", "./cards-6.js", "./cards-7.js", "./cards-8.js", "./cards-9.js", "./cards-10.js", "./cards-11.js", "./cards-12.js", "./cards-13.js", "./cards-14.js", "./cards-15.js", "./cards-16.js", "./cards-17.js", "./cards-18.js", "./cards-19.js", "./cards-20.js", "./cards-21.js", "./cards-22.js", "./cards-23.js", "./cards-24.js", "./cards-25.js", "./cards-26.js", "./cards-27.js", "./cards-28.js", "./cards-29.js", "./cards-30.js", "./cards-31.js", "./cards-32.js", "./cards-33.js", "./cards-34.js", "./cards-35.js", "./cards-36.js", "./cards-37.js", "./cards-38.js", "./cards-39.js", "./cards-40.js", "./cards-41.js", "./cards-42.js", "./cards-43.js", "./cards-44.js", "./manifest.webmanifest", "./icon.svg", "./sw.js"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) =>
