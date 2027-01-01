@@ -2,7 +2,7 @@
   "name": "UNION ARENA PWA 試版",
   "short_name": "UA 對戰",
   "lang": "zh-Hant",
-  "description": "私人 UNION ARENA 風格卡牌對戰 PWA 試版：十九副測試牌組打 Bot、1418 張卡牌資料庫（連明日方舟全系列，黃色及紫色全卡可對戰；天元突破 紅蓮螺巖綠色及紅色全卡可對戰；藍色監獄只入紅色，紅色全卡可對戰）、卡組編輯／自訂卡組（異圖選擇／代表圖）、上一步、對戰紀錄／回放，離線可玩。",
+  "description": "私人 UNION ARENA 風格卡牌對戰 PWA 試版 gh-v17：十九副測試牌組打 Bot、1418 張卡牌資料庫、卡組編輯／自訂卡組、上一步、對戰紀錄／回放。首頁只載主程式，卡圖按需要下載並逐檔入快取，頁尾顯示離線快取進度。",
   "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
